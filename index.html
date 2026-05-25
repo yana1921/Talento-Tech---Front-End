@@ -1,0 +1,102 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" type="image/x.icon" href="img/logo_icon.ico">
+    <!-- Hoja de estilos index -->
+    <link rel="stylesheet" href="estilos/index.css">
+    <!-- Google Fonts: librería de fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome: librería de íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <title>Talento Tech Ecommerce | Home</title>
+ 
+ </head>
+ <body>
+
+    <!-- ==================== HEADER ==================== -->
+    <!-- Barra de navegación fija en la parte superior -->
+    <header class="header">
+        <a href="#">
+            <img src="img/logo.png" class="logo" alt="logo principal" width="200px" height="150px">
+        </a>
+            <div>
+            <ul id="navbar" class="navbar">
+                <li><a href="#">Home</a></li>
+                <li><a href="pages/tienda.html">Tienda</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="pages/resenias.html">Reseñas</a></li>
+                <li><a href="pages/contacto.html">Contacto</a></li>
+                <li>
+                    <!-- Ícono del carrito de compras -->
+                    <a href="pages/carrito.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </li>
+                <!-- Botón para cerrar el menú en versión mobile -->
+                <a href="#" id="close" class="close">
+                    <i class="far fa-times" aria-hidden="true"></i>
+                </a>
+            </ul>
+            </div>
+            <!-- Versión mobile: ícono hamburguesa -->
+        <div class="mobile">
+            <a href="pages/carrito.html">
+                <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </header>
+
+    <!-- ==================== INTRODUCCION ==================== -->
+    <!-- Sección principal con imagen de fondo y llamada a la acción -->
+    <main>
+         <section class="introduccion">
+              <div class="introduccion-contenido">
+                  <h2>Historias del mundo, al alcance de tus manos.</h2>
+                  <p>Tienda on-line que conecta a los lectores con títulos internacionales y ediciones poco comunes provenientes de distintas partes del mundo, ofreciendo una forma simple y segura de acceder a obras que no suelen encontrarse en librerías locales.</p>
+                  <a href="pages/tienda.html" class="btn-comprar">Comprar</a>
+               </div>
+         </section> 
+    </main>
+ 
+    <!-- ==================== FOOTER ==================== -->
+    <!-- Pie de página con información de contacto y enlaces -->
+    <footer>
+        <div class="col">
+            <h4>Contacto</h4>
+            <p><strong>Dirección:</strong> Lectulandia 123, Ciudad Autónoma de Buenos Aires</p>
+            <p><strong>Teléfono:</strong> +54 11 1010 1515</p>
+            <p><strong>Horario:</strong> 9:00 a 18:00, Lunes a Viernes / 9:00 a 13:00, Sábados </p>
+            <div class="follow">
+                <h4>Seguinos</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>Mi Cuenta</h4>
+            <a href="#">Iniciar Sesión</a>
+            <a href="#">Ver Carrito</a>
+            <a href="#">Mis Favoritos</a>
+            <a href="#">Seguimiento de Pedido</a>
+            <a href="#">Ayuda</a>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Lectulandia. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+ </body>
+ </html>

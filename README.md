@@ -1,0 +1,1 @@
+La página se trata de una tienda online de libros cuyo stock no suele encontrarse en las librerias o de titulos en otros idiomas.

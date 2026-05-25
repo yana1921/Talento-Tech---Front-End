@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x.icon" href="../img/logo_icon.ico">
+    <link rel="stylesheet" href="../estilos/tienda.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        
+    <title>Talento Tech Ecommerce | Tienda</title>
+
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <!-- Barra de navegación fija en la parte superior -->
+    <header class="header">
+        <a href="#">
+           <img src="../img/logo.png" class="logo" alt="logo principal" width="200px" height="150px">
+        </a>  
+            <div>
+            <ul id="navbar" class="navbar">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="#">Tienda</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="resenias.html">Reseñas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <!-- Ícono del carrito de compras -->
+                    <a href="carrito.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </li>
+                <!-- Botón para cerrar el menú en versión mobile -->
+                <a href="#" id="close" class="close">
+                    <i class="far fa-times" aria-hidden="true"></i>
+                </a>
+            </ul>
+            </div>
+            <!-- Versión mobile: ícono hamburguesa -->
+        <div class="mobile">
+            <a href="pages/carrito.html">
+                <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </header>
+    
+    <!-- ==================== PRODUCTOS ==================== -->
+    <!-- Sección de productos usando Flexbox -->
+    <main>
+        <section class="seccion-libros seccion-p1">
+            <h2>A un click de ese libro que tanto buscás.</h2>
+            <p>Si no lo encontrás, podés enviarnos un mensaje a través de la sección de contacto y te ayudamos a conseguirlo.</p>
+            <div class="libros-contenedor">
+                
+                <!-- Tarjetas de los libros -->
+                <div class="libro">
+                    <img src="../img/libros/la_biblioteca_de_la_medianoche.jpg" alt="La biblioteca de la medianoche">
+                    <div class="libro-descripcion">
+                        <span>La biblioteca de la medianoche</span>
+                        <h5>Matt Haig</h5>
+                        <h5>Idioma español</h5>
+                        <h4>$45.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/scussa_ma_ti_chiamo_amore.jpg" alt="Scussa ma ti chiamo amore">
+                    <div class="libro-descripcion">
+                        <span>Scussa ma ti chiamo amore</span>
+                        <h5>Federico Moccia</h5>   
+                        <h5>Idioma italiano </h5>
+                        <h4>$48.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/flowers_in_the_attic.jpg" alt="Flowers in the attic">
+                    <div class="libro-descripcion">
+                        <span>Flowers in the attic</span>
+                        <h5>V.C. Andrews</h5>
+                        <h5>Idioma inglés</h5>
+                        <h4>$42.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/alchemised.jpg" alt="Alchemised">
+                    <div class="libro-descripcion">
+                        <span>Alchemised</span>
+                        <h5>SenLinYu</h5>
+                        <h5>Idioma español</h5>
+                        <h4>$59.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/il_barone_rampante.jpg" alt="Il barone rampante">
+                    <div class="libro-descripcion">
+                        <span>Il barone rampante</span>
+                        <h5>Italo Calvino</h5>
+                        <h5>Idioma italiano</h5>
+                        <h4>$39.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/the_invisible_life_of_addie_larue.jpg" alt="The invisible life of Addie LaRue">
+                    <div class="libro-descripcion">
+                        <span>The invisible life of Addie LaRue</span>
+                        <h5>V.E. Schwab</h5>
+                        <h5>Idioma inglés</h5>
+                        <h4>$59.99</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/mientras_las_princesas_duermen.jpg" alt="Mientras las princesas duermen">
+                    <div class="libro-descripcion">
+                        <span>Mientras las princesas duermen</span>
+                        <h5>Elizabeth Blacwell</h5>
+                        <h5>Idioma español</h5>
+                        <h4>$33.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+
+                <div class="libro">
+                    <img src="../img/libros/the_summer_i_turned_pretty.jpg" alt="The summer I turned pretty">
+                    <div class="libro-descripcion">
+                        <span>The summer I turned pretty</span>
+                        <h5>Jenny Han</h5>
+                        <h5>Idioma inglés</h5>
+                        <h4>$46.000</h4>
+                    </div>
+                    <a href="#" class="carrito">
+                        <i class="fal fa-shopping-cart"></i> Agregar
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main_>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <!-- Pie de página con información de contacto y enlaces -->
+    <footer>
+        <div class="col">
+            <h4>Contacto</h4>
+            <p><strong>Dirección:</strong> Lectulandia 123, Ciudad Autónoma de Buenos Aires</p>
+            <p><strong>Teléfono:</strong> +54 11 1010 1515</p>
+            <p><strong>Horario:</strong> 9:00 a 18:00, Lunes a Viernes / 9:00 a 13:00, Sábados </p>
+            <div class="follow">
+                <h4>Seguinos</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>Mi Cuenta</h4>
+            <a href="#">Iniciar Sesión</a>
+            <a href="#">Ver Carrito</a>
+            <a href="#">Mis Favoritos</a>
+            <a href="#">Seguimiento de Pedido</a>
+            <a href="#">Ayuda</a>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Lectulandia. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
